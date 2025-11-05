@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: #222222;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+
+nav {
+    margin: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 100px;
+}
+
+nav p {
+    color: #cfa407;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    margin-right: 90px;
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    font-size: large;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.nav-links a:hover {
+    color: #cfa407;
+    transition: 0.3s;
+}
+
+.herosection {
+    display: flex;
+    margin-top: 100px;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.herosection img {
+    border-bottom-left-radius: 40%;
+    border-top-right-radius: 40%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.left {
+    max-width: 500px;
+}
+
+.left p {
+    font-size: 28px;
+    font-weight: 700;
+    color: grey;
+    margin-top: 20px;
+}
+
+.left h1 {
+    margin-top: 5px;
+    color: white;
+    font-size: 32px;
+}
+
+.left h2 {
+    color: #cfa407;
+    margin-top: 10px;
+    font-size: 26px;
+}
+
+h5 {
+    margin-top: 20px;
+    font-size: 18px;
+    color: white;
+    line-height: 1.6;
+}
+
+.resume {
+    margin-top: 20px;
+    color: #cfa407;
+    background-color: black;
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: 1px solid #cfa407;
+    cursor: pointer;
+}
+
+.resume:hover, .submit-btn:hover {
+    background-color: #cfa407;
+    color: black;
+    transition: 0.3s;
+}
+
+
+.certificates {
+    margin-top: 120px;
+    color: white;
+    text-align: center;
+}
+
+.cert1, .cert2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    gap: 50px;
+}
+
+.cert1 img, .cert2 img {
+    width: 300px;
+    height: auto;
+    border-radius: 20px;
+}
+
+.cert-text {
+    max-width: 400px;
+    text-align: left;
+}
+
+.contact {
+    text-align: center;
+    margin-top: 100px;
+    color: white;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+    color: #cfa407;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form input, form textarea {
+    width: 350px;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid white;
+    background-color: transparent;
+    color: white;
+}
+
+form textarea {
+    height: 120px;
+}
+
+.submit-btn {
+    color: #cfa407;
+    background-color: black;
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: 1px solid #cfa407;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 80px;
+    color: whitesmoke;
+    font-size: 14px;
+}
+
+
+@media (max-width: 600px) {
+
+    nav {
+        margin: 20px;
+        flex-direction: column;
+        margin-left: 0;
+    }
+
+    .nav-links {
+        margin-right: 0;
+        margin-top: 15px;
+    }
+
+    .nav-links ul {
+        flex-direction: column; 
+        gap: 10px;
+        align-items: center;
+    }
+
+    .herosection {
+        flex-direction: column; 
+        margin-top: 50px;
+        gap: 40px;
+        padding: 0 20px; 
+        text-align: center; 
+    }
+
+    .left {
+        max-width: 100%;
+    }
+
+    .left p, .left h1, .left h2, h5 {
+        text-align: center;
+    }
+
+    .herosection img {
+        height: 250px; 
+    }
+
+
+    .cert1, .cert2 {
+        flex-direction: column; 
+        margin: 30px 20px;
+        gap: 20px;
+    }
+    
+    .cert2 {
+
+        flex-direction: column-reverse;
+    }
+    
+    .cert1 img, .cert2 img {
+        width: 90%; 
+        max-width: 300px;
+    }
+
+    .cert-text {
+        max-width: 90%;
+        text-align: center; 
+    
+
+    form input, form textarea {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    footer {
+        margin-top: 50px;
+    }
+}
+}
